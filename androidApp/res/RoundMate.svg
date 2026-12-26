@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102c60"/>
+      <stop offset="0.55" stop-color="#061638"/>
+      <stop offset="1" stop-color="#020b24"/>
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="0.55" stop-color="#fff0d6"/>
+      <stop offset="1" stop-color="#e4c69e"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0" stop-color="#62f3dc"/>
+      <stop offset="0.4" stop-color="#00d1b3"/>
+      <stop offset="1" stop-color="#007f77"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00a999"/>
+      <stop offset="1" stop-color="#006b64"/>
+    </linearGradient>
+  </defs>
+  <title>Table score app icon</title>
+  <rect width="1024" height="1024" fill="url(#background)"/>
+  <g transform="rotate(-15 380 405)">
+    <rect x="202" y="185" width="332" height="467" rx="43" fill="#02091c" opacity="0.75"/>
+    <rect x="202" y="175" width="332" height="467" rx="43" fill="url(#ivory)"/>
+    <path d="M365 290 435 390 365 490 295 390Z" fill="#d71935"/>
+  </g>
+  <g transform="rotate(15 644 415)">
+    <rect x="476" y="188" width="332" height="467" rx="43" fill="#02091c" opacity="0.75"/>
+    <rect x="476" y="178" width="332" height="467" rx="43" fill="url(#ivory)"/>
+    <path d="M642 286 C612 328 553 369 553 410 C553 457 606 475 634 443 C630 467 617 488 600 502 H684 C667 488 654 467 650 443 C678 475 731 457 731 410 C731 369 672 328 642 286Z" fill="#061638"/>
+  </g>
+  <rect x="472" y="582" width="335" height="220" rx="32" fill="#02091c" opacity="0.75"/>
+  <rect x="472" y="572" width="335" height="220" rx="32" fill="url(#ivory)"/>
+  <g fill="none" stroke="#061638" stroke-width="13" stroke-linejoin="round">
+    <rect x="499" y="599" width="281" height="164" rx="11"/>
+    <path d="M592 599 V763 M686 599 V763 M499 654 H780 M499 708 H780"/>
+  </g>
+  <path d="M306 568 H382 L448 730 Q462 767 422 780 Q344 803 266 780 Q226 767 240 730Z" fill="url(#base)"/>
+  <path d="M306 568 H382 L447 722 Q454 744 422 752 Q344 774 266 752 Q234 744 241 722Z" fill="url(#teal)"/>
+  <circle cx="344" cy="541" r="73" fill="url(#teal)"/>
+  <path d="M293 532 Q297 495 331 488 Q346 486 344 497 Q313 508 306 535Z" fill="#b1fff0" opacity="0.48"/>
+</svg>
+
+
